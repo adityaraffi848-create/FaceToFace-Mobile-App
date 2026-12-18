@@ -1,0 +1,1 @@
+# FaceToFace ProGuard rules
